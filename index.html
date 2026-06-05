@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShopNow — Mode et accessoires. Découvrez la nouvelle collection.">
+  <title>ShopNow — Page d'accueil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/images/icon.jpeg" type="image/jpeg">
+</head>
+<body>
+
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">ShopNow</a>
+
+      <button class="burger" id="burger" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <a href="categories/categorie-hommes.html">Hommes</a>
+        <a href="categories/categorie-femmes.html">Femmes</a>
+        <a href="categories/categorie-chaussure.html">Chaussures</a>
+        <a href="categories/categorie-accessoire.html">Accessoires</a>
+        <a href="produits/support.html">Support</a>
+      </nav>
+
+      <div class="header-icons">
+        <a class="icon-btn" href="produits/404.html" aria-label="Rechercher">
+          <span aria-hidden="true">🔍</span>
+        </a>
+        <a class="icon-btn" href="produits/404.html" aria-label="Mon compte">
+          <span aria-hidden="true">👤</span>
+        </a>
+        <a class="icon-btn icon-btn--cart" href="produits/404.html" aria-label="Mon panier">
+          <span aria-hidden="true">🛒</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+
+    <section class="hero" aria-label="Promotion principale">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">Nouvelle collection</span>
+          <p class="promo-discount">-30%</p>
+          <h1 class="promo-title">Sur la nouvelle collection</h1>
+          <p class="promo-text">Des pièces essentielles pour un style affirmé, confortable et intemporel.</p>
+          <a class="cta-btn" href="categories/categorie-femmes.html">Je fonce</a>
+        </div>
+
+        <div class="hero-image">
+          <img src="assets/images/hero.jpeg" alt="Modèle portant un manteau">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="titre-produits">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="titre-produits">Produits en vedette</h2>
+          <p class="section-subtitle">Nos coups de cœur du moment</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-card__image">
+              <img src="assets/images/T-shirt uni.jpeg" alt="T-shirt blanc">
+            </div>
+            <div class="card-body">
+              <h3 class="product-title">T-shirt</h3>
+              <p class="product-price">29,99 €</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image">
+              <img src="assets/images/jeans bleu.jpeg" alt="Jeans bleu">
+            </div>
+            <div class="card-body">
+              <h3 class="product-title">Jeans</h3>
+              <p class="product-price">48,99 €</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image">
+              <img src="assets/images/sac à main.jpeg" alt="Sac à main">
+            </div>
+            <div class="card-body">
+              <h3 class="product-title">Sac à main</h3>
+              <p class="product-price">88,99 €</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image">
+              <img src="assets/images/sneakers.jpeg" alt="Baskets blanches">
+            </div>
+            <div class="card-body">
+              <h3 class="product-title">Sneakers</h3>
+              <p class="product-price">58,39 €</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--categories" aria-labelledby="titre-categories">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="titre-categories">Catégories</h2>
+          <p class="section-subtitle">Explorez nos univers</p>
+        </div>
+
+        <div class="categories-grid">
+          <a class="category-card" href="categories/categorie-hommes.html">
+            <img src="assets/images/hommes.jpeg" alt="Catégorie Hommes">
+            <span class="category-label">Hommes</span>
+          </a>
+
+          <a class="category-card" href="categories/categorie-femmes.html">
+            <img src="assets/images/femmes.jpeg" alt="Catégorie Femmes">
+            <span class="category-label">Femmes</span>
+          </a>
+
+          <a class="category-card" href="categories/categorie-chaussure.html">
+            <img src="assets/images/chaussures.jpeg" alt="Catégorie Chaussures">
+            <span class="category-label">Chaussures</span>
+          </a>
+
+          <a class="category-card" href="categories/categorie-accessoire.html">
+            <img src="assets/images/accessoires.jpeg" alt="Catégorie Accessoires">
+            <span class="category-label">Accessoires</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" aria-label="Inscription à la newsletter">
+      <div class="container newsletter-inner">
+        <div class="newsletter-left">
+          <h2 class="newsletter-title">S'inscrivez-vous à notre newsletter</h2>
+          <p class="newsletter-text">Recevez les dernières tendances et offres directement dans votre mail.</p>
+        </div>
+
+        <form class="newsletter-form" id="newsletter-form" action="#" method="post" aria-label="Formulaire newsletter">
+          <label for="email" class="visually-hidden">Adresse email</label>
+          <input id="email" type="email" name="email" placeholder="Votre adresse email" required>
+          <button class="subscribe-btn" type="submit">S'inscrire</button>
+        </form>
+
+        <p class="newsletter-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">ShopNow</p>
+      <p class="footer-copy">© <span id="year"></span> ShopNow — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

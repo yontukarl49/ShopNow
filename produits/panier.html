@@ -1,0 +1,59 @@
+﻿<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mon Panier & Support - ShopNow</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- Header -->
+    <header>
+      <div class="brand">ShopNow</div>
+      <nav>
+        <a href="../index.html">Accueil</a>
+        <a href="../categories/categorie-hommes.html">Hommes</a>
+        <a href="../categories/categorie-femmes.html">Femmes</a>
+        <a href="../categories/categorie-chaussure.html">Chaussures</a>
+        <a href="../categories/categorie-accessoire.html">Accessoires</a>
+        <a href="panier.html">Panier</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Section Panier -->
+      <section>
+        <h1>Mon Panier</h1>
+        <p class="muted">Votre panier est actuellement vide.</p>
+      </section>
+
+      <!-- Section Support -->
+      <section style="margin-top:40px">
+        <h2>Contactez-nous</h2>
+        <p class="muted">Une question ? Besoin d’aide ? Remplissez le formulaire ci-dessous.</p>
+
+        <form class="support-form" action="mailto:contact@shopnow.com" method="post" enctype="text/plain">
+          <label for="name">Nom :</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email :</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="message">Message :</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit">Envoyer</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="muted">
+      © 2025 ShopNow — Tous droits réservés. | <a href="mentions-legales.html">Mentions légales</a>
+    </footer>
+  </div>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
